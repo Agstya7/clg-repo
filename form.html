@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Form</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <marquee>
+        <!--GCET JAMMU Time Table-->
+    </marquee>
+    <h1 style="color:#D431CF; text-align: center; font-size: 35px;">Government College of Engineering and Technology, Jammu</h1>
+
+    <h2 style="text-align:center; color:#444;">
+        Department of Information Technology
+    </h2>
+    <h3>Student Name: Agstya</h3>
+
+    <!--introduction-->
+    <h3>Image </h3>
+    <p id="intro">
+        Hello! My name is Agstya, and I am a student at GCET Jammu. I am currently pursuing my studies in the field of Information Technology. I have a keen interest in computer networks and protocols, and I am always eager to learn more about the latest advancements in technology. In my free time, I enjoy exploring new software tools and working on personal projects related to IT.
+    </p>
+
+    <!--Image-->
+    <h3>Image</h3>
+    <img src="download.jpg" width="200" height="200">
+
+    <!--Hyperlinks-->
+    <h4>Useful Links</h4>
+    <br>
+    <a href="https://www.google.com" target="_blank">Google</a><br>
+    <a href="https://www.facebook.com" target="_blank">Facebook</a></body><br>
+
+    <!--Educational Background-->
+    <h4>Educational Background</h4>
+    <ol>
+        <li>Completed 10th grade from BSF Sr. Secondary School</li>
+        <li>Completed 12th grade from SRML HSS </li>
+        <li>Currently pursuing B.Tech in Information Technology at GCET Jammu</li>
+    </ol>
+
+    <!--Hobbies-->
+    <h4>Hobbies</h4>
+    <ul>
+        <li>Playing video games</li>
+        <li>Reading books</li>
+        <li>Listening to music</li>
+    </ul>
+
+    <!--Time Table-->
+    <table id="timetable" border="1" cellspacing="0" cellpadding="12" style="width: 100%; text-align: center;">
+        <tr style="background-color: red; color: black;">
+            <th>Day</th>
+            <th>9:00 - 10:00</th>
+            <th>10:00 - 11:00</th>
+            <th>11:00 - 12:00</th>
+            <th>12:00 - 1:00</th>
+            <th>1:00 - 2:00</th>
+            <th>2:00 - 3:00</th>
+            <th>3:00 - 4:00</th>
+            <th>4:00 - 5:00</th>
+        </tr>
+
+        <tr>
+            <td>Monday</td>
+            <td>DSD</td>
+            <td>WEB TECH </td>
+            <td>ENTP
+                <hr>
+                DSD
+            </td>
+            <td>OOPS C++</td>
+            <td rowspan="5" class="break"; align="center">
+                 B<br>
+                R<br>
+                E<br>
+                A<br>
+                K<br>
+            </td>
+            <td>MATHS</td>
+            <td colspan="2" align="center">
+                DSD LAB
+                <hr>
+            career counselling
+            </td>
+        </tr>
+
+        <tr>
+            <td>Tuesday</td>
+            <td>ENTP</td>
+            <td>WEB TECH</td>
+            <td>DSD</td>
+            <td>MATHS</td>
+            <td colspan="3"; align="center">
+                OOPS LAB G1
+                <hr>
+                WEB TECH G2
+            </td>
+        </tr>
+
+        <tr>
+            <td>Wednesday</td>
+            <td>MOOC</td>
+            <td>OOPS C++</td>
+            <td>DSD</td>
+            <td>ENTP</td>
+            <td colspan="3"; align="center">
+                WEB TECH G1
+                <hr>
+               OOPS LAB G2
+            </td>
+        </tr>
+
+        <tr>
+            <td>Thursday</td>
+            <td>Maths
+                <hr>
+                ENTP
+            </td>
+            <td>CYBER ETHICS</td>
+            <td>WEB TECH</td>
+            <td>OOPS C++</td>
+            <td>ENTP</td>
+            <td colspan="2" align="center">
+                DSD LAB
+                <hr>
+            career counselling
+        </tr>
+
+        <tr>
+            <td>Friday</td>
+            <td>OOPS C++
+                <hr>
+                web tech
+            </td>
+            <td>Maths</td>
+            <td>CYBER ETHICS</td>
+            <td>WEB TECH
+                <hr>
+                maths
+            </td>
+            <td>DSD
+                <hr>
+                oops c++
+            </td>
+        <td>departmental activities</td>
+         <td>library</td> 
+        </tr>
+    </table>
+
+    <!--Student Regestration Form-->>
+    <h2>Student Registration Form</h2>
+
+    <form action="https://youtu.be/NK7AfP_wi8M?si=tvdnwJLkuY6AAw31">
+
+        <label>Name:</label>
+        <input type="text" required name="name">
+        <br><br>
+
+        <label>Parentage:</label>
+        <input type="text" name="Parentage">
+        <br><br>
+
+        <label>Previous school:</label>
+        <input type="text" name="Previos school">
+        <br><br>
+        
+        <label>date of birth:</label>
+        <input type="date">
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" required name="email">
+        <br><br>
+
+        <label>Password:</label>
+        <input type="password" required name="password">
+        <br><br>
+
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="male"> Male
+        <input type="radio" name="gender" value="female"> Female
+        <br><br>
+
+        <label>subject:</label>
+        <input type="checkbox" name="subject"> ENTP
+        <input type="checkbox" name="subject"> WEB TECH
+        <input type="checkbox" name="subject"> MATHS
+        <br><br>
+
+        <label>Course:</label>
+        <select name="course">
+            <option>B. TECH</option>
+            <option>BBA</option>
+            <option>BA</option>
+            <option>B.Sc</option>
+        </select>
+        <br><br>
+
+        <label>Address:</label><br>
+        <textarea name="address" rows="4" cols="30"></textarea>
+        <br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+
+</body>
+</html>
