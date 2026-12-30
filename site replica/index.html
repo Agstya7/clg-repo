@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UrbanBasket | Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <nav class="navbar container">
+
+            <a class="logo" href="index.html">
+                UrbanBasket<span>.</span>
+            </a>
+
+            <div class="nav-links">
+                <a class="active" href="index.html">Home</a>
+                <a href="products.html">Shop</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="nav-actions">
+
+                <button class="search-toggle" id="search-toggle">
+                🔍 Search
+                </button>
+
+                <button id="dark-mode-toggle" class="dark-mode-btn">
+                🌙 Dark Mode
+                </button>
+
+                <a class="cart-button" href="cart.html">
+                🛒 Cart (<span id="cart-count">0</span>)
+                </a>
+
+            </div>
+
+            <div class="search-box" id="search-box" hidden>
+                <input>
+                    type="search"
+                    id="nav-search"
+                    placeholder="Search products..."
+
+                    <button id="search-submit">
+                        Search
+                    </button>
+                <input>
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero container">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">
+                    EVERYDAY FINDS, BETTER LIVING
+                </p>
+
+                <h1>
+                    Good things.<br>
+                    <span>Great everyday.</span>
+                </h1>
+
+                <p>
+                    Thoughtfully picked essentials for your style,
+                    your space, and your daily routine.
+                </p>
+
+                <a class="btn" href="products.html">
+                    Shop the collection →
+                </a>
+
+            </div>
+
+            <div class="hero-visual">
+                <img
+                    src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1100&q=85"
+                    alt="Shop interior">
+            </div>
+
+        </section>
+
+        <section class="section container">
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="eyebrow">HAND-PICKED FOR YOU</p>
+                    <h2>Popular right now</h2>
+                </div>
+
+                <a class="text-link" href="products.html">
+                    View all →
+                </a>
+
+            </div>
+
+            <div class="product-grid" id="featured-products"></div>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+
+        <div class="container footer-inner">
+
+            <a class="logo footer-logo" href="index.html">
+                UrbanBasket<span>.</span>
+            </a>
+
+            <p>Good finds for everyday living.</p>
+
+            <p>© 2026 UrbanBasket. All rights reserved.</p>
+
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

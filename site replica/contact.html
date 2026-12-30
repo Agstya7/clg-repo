@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | UrbanBasket</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <nav class="navbar container">
+
+            <a class="logo" href="index.html">
+                UrbanBasket<span>.</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="products.html">Shop</a>
+                <a href="about.html">About</a>
+                <a class="active" href="contact.html">Contact</a>
+            </div>
+
+            <div class="nav-actions">
+                <button id="dark-mode-toggle" class="dark-mode-btn">
+                    🌙 Dark Mode
+                </button>
+
+                <a class="cart-button" href="cart.html">
+                    🛒 Cart (<span id="cart-count">0</span>)
+                </a>
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="page-banner">
+
+            <div class="container">
+
+                <p class="eyebrow">WE'RE HERE TO HELP</p>
+
+                <h1>Let's talk.</h1>
+
+                <p>
+                    Have a question or an idea? Send us a message.
+                </p>
+
+            </div>
+
+        </section>
+
+        <section class="section container">
+
+            <div class="contact-container">
+
+                <div class="contact-info">
+
+                    <p class="eyebrow">GET IN TOUCH</p>
+
+                    <h2>We'd love to hear from you.</h2>
+
+                    <p>
+                        Share a question, feedback, or suggestion
+                        about this demo store.
+                    </p>
+
+                    <p>
+                        <strong>Email:</strong>
+                        hello@urbanbasket.example
+                    </p>
+
+                    <p class="contact-note">
+                        This is a front-end demo; messages are not
+                        sent to a real inbox.
+                    </p>
+
+                </div>
+
+                <form class="contact-form" id="contact-form">
+
+                    <h2>Send a message</h2>
+
+                    <label for="contact-name">Your name</label>
+
+                    <input
+                        id="contact-name"
+                        name="name"
+                        type="text"
+                        placeholder="Enter your name"
+                        required>
+
+                    <label for="contact-email">Email address</label>
+
+                    <input
+                        id="contact-email"
+                        name="email"
+                        type="email"
+                        placeholder="you@example.com"
+                        required>
+
+                    <label for="contact-subject">Subject</label>
+
+                    <input
+                        id="contact-subject"
+                        name="subject"
+                        type="text"
+                        placeholder="How can we help?"
+                        required>
+
+                    <label for="contact-message">Message</label>
+
+                    <textarea
+                        id="contact-message"
+                        name="message"
+                        placeholder="Write your message here..."
+                        required></textarea>
+
+                    <button class="btn" type="submit">
+                        Send message →
+                    </button>
+
+                    <p
+                        id="form-feedback"
+                        class="form-feedback"
+                        role="status">
+                    </p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+
+        <div class="container footer-inner">
+
+            <a class="logo footer-logo" href="index.html">
+                UrbanBasket<span>.</span>
+            </a>
+
+            <p>© 2026 UrbanBasket. All rights reserved.</p>
+
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

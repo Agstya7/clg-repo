@@ -1,0 +1,1 @@
+<?php $route="checkout"; require __DIR__."/index.php"; ?>

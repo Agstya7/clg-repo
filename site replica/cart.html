@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart | UrbanBasket</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <nav class="navbar container">
+
+            <a class="logo" href="index.html">
+                UrbanBasket<span>.</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="products.html">Shop</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="nav-actions">
+                <button id="dark-mode-toggle" class="dark-mode-btn">
+                    🌙 Dark Mode
+                </button>
+
+                <a class="cart-button" href="cart.html">
+                    🛒 Cart (<span id="cart-count">0</span>)
+                </a>
+            </div>
+
+        </nav>
+    </header>
+
+    <main class="container cart-section">
+
+        <div class="page-title">
+
+            <p class="eyebrow">JUST A FEW GOOD FINDS</p>
+
+            <h1>Your shopping cart</h1>
+
+            <p>Review your picks before checking out.</p>
+
+        </div>
+
+        <div class="cart-layout">
+
+            <section class="cart-main">
+
+                <div id="cart-products" class="cart-products"></div>
+
+                <div id="empty-cart" class="empty-state empty-cart" hidden>
+
+                    <div class="empty-icon">🛒</div>
+
+                    <h2>Your cart is empty</h2>
+
+                    <p>
+                        Looks like you haven't added anything just yet.
+                    </p>
+
+                    <a class="btn" href="products.html">
+                        Explore the shop →
+                    </a>
+
+                </div>
+
+                <a class="text-link continue-shopping" href="products.html">
+                    ← Continue shopping
+                </a>
+
+            </section>
+
+            <aside class="cart-summary">
+
+                <h2>Order summary</h2>
+
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="cart-subtotal">₹0</span>
+                </div>
+
+                <div class="summary-row">
+                    <span>Delivery</span>
+                    <span id="cart-delivery">Free</span>
+                </div>
+
+                <div class="summary-row summary-total">
+                    <strong>Total</strong>
+                    <strong id="cart-total">₹0</strong>
+                </div>
+
+                <p class="summary-note">
+                    Delivery is free on this demo store.
+                </p>
+
+                <button class="btn checkout-btn" id="checkout-button">
+                    Proceed to checkout →
+                </button>
+
+                <p class="secure-note">
+                    Demo checkout — no payment is collected.
+                </p>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <footer class="site-footer">
+
+        <div class="container footer-inner">
+
+            <a class="logo footer-logo" href="index.html">
+                UrbanBasket<span>.</span>
+            </a>
+
+            <p>© 2026 UrbanBasket. All rights reserved.</p>
+
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

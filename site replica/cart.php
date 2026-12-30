@@ -1,0 +1,1 @@
+<?php $route="cart"; require __DIR__."/index.php"; ?>

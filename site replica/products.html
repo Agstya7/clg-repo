@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | UrbanBasket</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <nav class="navbar container">
+
+            <a class="logo" href="index.html">
+                UrbanBasket<span>.</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a class="active" href="products.html">Shop</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="nav-actions">
+                <button id="dark-mode-toggle" class="dark-mode-btn">
+                    🌙 Dark Mode
+                </button>
+
+                <a class="cart-button" href="cart.html">
+                    🛒 Cart (<span id="cart-count">0</span>)
+                </a>
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="page-banner">
+
+            <div class="container">
+
+                <p class="eyebrow">THE URBANBASKET EDIT</p>
+
+                <h1>Find your everyday favourite.</h1>
+
+                <p>
+                    Explore practical pieces with a little extra personality.
+                </p>
+
+            </div>
+
+        </section>
+
+        <section class="section container">
+
+            <div class="shop-toolbar">
+
+                <p id="product-count">Our collection</p>
+
+                <label class="search-label">
+                    Search products
+
+                    <input
+                        id="product-search"
+                        type="search"
+                        placeholder="Try sneakers">
+                </label>
+
+            </div>
+
+            <div class="product-grid" id="all-products"></div>
+
+            <p id="no-products" class="empty-state" hidden>
+                No products match your search.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+
+        <div class="container footer-inner">
+
+            <a class="logo footer-logo" href="index.html">
+                UrbanBasket<span>.</span>
+            </a>
+
+            <p>Good finds for everyday living.</p>
+
+            <p>© 2026 UrbanBasket. All rights reserved.</p>
+
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

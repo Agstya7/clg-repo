@@ -1,0 +1,1 @@
+<?php $route="contact"; require __DIR__."/index.php"; ?>

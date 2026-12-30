@@ -1,0 +1,1 @@
+<?php $route="admin_products"; require __DIR__."/index.php"; ?>
